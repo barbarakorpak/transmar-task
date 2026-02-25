@@ -1,0 +1,6 @@
+@TransmarTask_HostAddress = http://localhost:5263
+
+GET {{TransmarTask_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

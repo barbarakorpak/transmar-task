@@ -1,0 +1,16 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Angular
+node_modules/
+dist/
+
+# Visual Studio Code
+.vscode/
+
+# Logs
+*.log
